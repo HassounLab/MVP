@@ -14,7 +14,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from itertools import groupby
 from pathlib import Path
-from myopic_mces.myopic_mces import MCES
+# from myopic_mces.myopic_mces import MCES
 from rdkit.Chem import AllChem as Chem
 from rdkit.Chem import DataStructs, Draw
 from rdkit.Chem.Descriptors import ExactMolWt
